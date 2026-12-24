@@ -5,9 +5,9 @@ go 1.27.0
 toolchain go1.27.5
 
 require (
-	github.com/roadrunner-server/api-go/v6 v6.1.0
-	github.com/roadrunner-server/app-logger/v6 v6.0.0
-	github.com/roadrunner-server/config/v6 v6.0.1
+	github.com/roadrunner-server/api-go/v6 v6.1.1
+	github.com/roadrunner-server/app-logger/v6 v6.0.1
+	github.com/roadrunner-server/config/v6 v6.0.2
 	github.com/roadrunner-server/endure/v2 v2.7.2
 	github.com/roadrunner-server/goridge/v4 v4.0.2
 	github.com/roadrunner-server/rpc/v6 v6.1.0
